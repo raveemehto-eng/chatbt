@@ -30,7 +30,7 @@ const ChatBox = () => {
     setLoading(true);
 
     try {
-      const response = await fetch("http://localhost:3080", {
+      const response = await fetch("https://chatbt-8rh0.onrender.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
